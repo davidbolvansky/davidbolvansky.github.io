@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dávid Bolvanský is a software engineer working on applied security, autonomous AI agents, and production application-security systems.">
+  <meta name="theme-color" content="#101210">
+  <meta property="og:title" content="Dávid Bolvanský — Applied Security Engineer">
+  <meta property="og:description" content="Software engineering for AI systems that operate on untrusted inputs and real infrastructure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://davidbolvansky.github.io/">
+  <title>Dávid Bolvanský — Applied Security Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="/" aria-label="Dávid Bolvanský, home">
+        <span class="brand-mark" aria-hidden="true">DB</span>
+        <span class="brand-role">Applied security engineer</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-links"><span></span></button>
+      <ul class="nav-links" id="primary-links">
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-main">
+          <p class="kicker">Dávid Bolvanský · Brno, Czechia</p>
+          <h1 id="hero-title">Applied security for systems that act.</h1>
+          <p class="hero-lead">I am a software engineer working at the intersection of application security, autonomous AI agents, and production infrastructure.</p>
+          <p class="hero-note">My focus is practical: build the system, expose it to real failure, and engineer boundaries that still hold when its intelligent component does not.</p>
+          <a class="text-link" href="#talks">Selected talks <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <aside class="profile-index" aria-label="Professional profile">
+          <p class="index-label">Working profile / 2026</p>
+          <dl>
+            <div><dt>Role</dt><dd>Staff Software Engineer</dd></div>
+            <div><dt>Current focus</dt><dd>Autonomous application security</dd></div>
+            <div><dt>Engineering</dt><dd>AI agents, DAST, APIs, distributed systems</dd></div>
+            <div><dt>Earlier work</dt><dd>LLVM, Clang, P4 compilers</dd></div>
+            <div><dt>Speaking</dt><dd>Production lessons, not product demos</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="talks" aria-labelledby="talks-title">
+        <div class="section-marker" aria-hidden="true">01</div>
+        <div class="section-body">
+          <div class="section-heading">
+            <p class="kicker">Talks</p>
+            <h2 id="talks-title">What survived contact with production.</h2>
+            <p>These talks come from systems I helped build. The interesting parts are the failures, the constraints, and the engineering decisions made after the demo stopped being enough.</p>
+          </div>
+
+          <article class="talk-row">
+            <div class="talk-date"><time datetime="2026-11-06">06.11.2026</time><span>Brno</span></div>
+            <div class="talk-copy">
+              <p class="talk-event">CyberCamp AI</p>
+              <h3><a href="talks/ai-pentesting/">AI Pentesting: Hype or Reality?</a></h3>
+              <p>Lessons from building an autonomous pentesting system: useful agentic reasoning, expensive failure modes, deterministic control, and evidence that can be trusted.</p>
+            </div>
+            <a class="arrow-link" href="talks/ai-pentesting/" aria-label="View AI Pentesting: Hype or Reality?">↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-marker" aria-hidden="true">02</div>
+        <div class="section-body">
+          <div class="section-heading wide-heading">
+            <p class="kicker">Current work · Talk in development</p>
+            <h2 id="work-title">If an agent can execute code, design for RCE.</h2>
+            <p>Prompt injection is not only a model problem. Once an agent can browse, call APIs, read files, or run generated code, it becomes a systems-security problem.</p>
+          </div>
+
+          <div class="work-grid">
+            <div class="work-statement">
+              <p class="pull-quote">Assume the agent is compromised. Then limit what the compromise can become.</p>
+              <p>This work uses autonomous pentesting as a demanding case study, but the threat model applies to any production agent that turns untrusted content into consequential actions.</p>
+            </div>
+            <ol class="control-list">
+              <li><span>01</span><div><strong>Know the provenance</strong><p>Keep untrusted content identifiable across the context pipeline.</p></div></li>
+              <li><span>02</span><div><strong>Constrain authority</strong><p>Give tools explicit scope; keep policy outside model reasoning.</p></div></li>
+              <li><span>03</span><div><strong>Contain execution</strong><p>Use OS, network, privilege, and resource boundaries as independent layers.</p></div></li>
+              <li><span>04</span><div><strong>Verify out of band</strong><p>Do not let the same agent both make a claim and define its proof.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="background" aria-labelledby="background-title">
+        <div class="section-marker" aria-hidden="true">03</div>
+        <div class="section-body">
+          <div class="section-heading">
+            <p class="kicker">Background</p>
+            <h2 id="background-title">Security, built from the software inward.</h2>
+          </div>
+
+          <div class="background-grid">
+            <div class="bio-copy">
+              <p>I am a Staff Software Engineer at Invicti, currently building autonomous application-security systems. My work sits between security engineering and software engineering: threat models must become concrete controls, and those controls must remain operable under production load.</p>
+              <p>Before agentic security, I worked on dynamic application and API security, scanner internals, and compiler engineering across LLVM, Clang, and P4. That background shapes how I approach AI systems: inspect the entire execution path, distrust implicit authority, and make failure observable.</p>
+              <p>I speak about engineering evidence—incidents, architecture changes, and techniques that can be reproduced—not predictions about what AI may eventually do.</p>
+            </div>
+            <div class="practice-list" aria-label="Areas of practice">
+              <div><span>Applied AI security</span><small>Agents that consume hostile inputs</small></div>
+              <div><span>Application security</span><small>DAST, APIs, autonomous pentesting</small></div>
+              <div><span>Production systems</span><small>Isolation, orchestration, observability</small></div>
+              <div><span>Low-level engineering</span><small>Compilers, runtimes, Linux controls</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-marker" aria-hidden="true">04</div>
+        <div class="section-body contact-body">
+          <div>
+            <p class="kicker">Contact</p>
+            <h2 id="contact-title">For technical talks and engineering discussions.</h2>
+          </div>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/davidbolvansky/" rel="me">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/davidbolvansky" rel="me">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span data-current-year>2026</span> Dávid Bolvanský</span>
+    <span>Applied security · Software engineering</span>
+  </footer>
+</body>
+</html>
